@@ -1,0 +1,11 @@
+{
+  "id": "MY01",
+  "width_m": 10.0,
+  "depth_m": 7.0,
+  "storeys": 4,
+  "floor_height_m": 3.0,
+  "facade_azimuth_deg": 180,
+  "balcony_depth_m": 1.6,
+  "loggia_depth_m": 1.0,
+  "variants": ["mixAB", "balcony"]
+}

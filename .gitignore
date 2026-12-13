@@ -1,0 +1,27 @@
+# Python environment and build output (bash facade/run.sh setup recreates them)
+.venv/
+__pycache__/
+*.pyc
+build/
+cutils.c
+*.so
+.DS_Store
+
+# Data, checkpoints and run outputs (bash facade/run.sh data / train / test recreate them)
+data/*
+!data/put data here.txt
+checkpoint/*
+!checkpoint/put checkpoint here.txt
+samples/
+output_for_eval/
+output_for_FID/
+splits/*facade*
+
+# Facade tool outputs (cases, viewers, reports, step pages and logs)
+facade/cases/
+facade/results/
+facade/returned/
+facade/traces/
+facade/preview/
+facade/logs/
+facade/validation/

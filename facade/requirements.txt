@@ -1,0 +1,10 @@
+# Python packages for the original code plus the facade tools (installed by: bash facade/run.sh setup).
+# numpy stays below 1.24: the original binvox_rw.py uses np.bool / np.int, which numpy 1.24 removed.
+torch==2.8.0
+numpy==1.23.5
+scipy==1.13.1
+scikit-learn==1.6.1
+opencv-python-headless==4.10.0.84
+h5py==3.11.0
+PyMCubes==0.1.6
+Cython==3.0.11
