@@ -3,7 +3,7 @@
 This folder is the original DECOR-GAN repository
 (https://github.com/czq142857/DECOR-GAN, commit `3d736bf`, MIT licence, `LICENSE` unchanged)
 with three additions: façade data in the original data layout, two marked changes to the original
-code, and a `facade/` folder holding everything else. The original `README.md` still describes the
+code, and a `facade/` folder holding everything else. The original README, kept as `README_original.md`, describes the
 original method and its commands.
 
 ## Workflow
@@ -38,7 +38,9 @@ Steps 5 and 6 run the original commands. You can also type them yourself:
 
 ```
 decorgan_compex2/
-├── LICENSE  README.md  teaser.png                    original, unchanged
+├── README.md                                          this project's README (folder map, pictures)
+├── docs/images/                                       the README pictures (facade/toolkit/make_readme_images.py)
+├── LICENSE  README_original.md  teaser.png          original, unchanged (README renamed)
 ├── main.py *  modelAE.py *  modelAE_GD.py  utils.py   original (* = marked FACADE changes, below)
 ├── binvox_rw.py  binvox_rw_faster.py  cutils.pyx  setup.py
 ├── evalAE.py  evalFID.py  evalResNet.py

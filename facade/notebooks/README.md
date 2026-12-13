@@ -28,6 +28,7 @@ Made by `python3 facade/toolkit/make_notebooks.py`. Open one in VS Code to read 
 | [facade/toolkit/binvox_np.py](facade/toolkit/binvox_np.ipynb) | 9 | Fast numpy .binvox reader/writer used by the export (same file format as the original). |
 | [facade/toolkit/facade_data.py](facade/toolkit/facade_data.ipynb) | 24 | Bridges facade cases and this repository: exports cases to the original data format and splits, and reads the model outputs back for evaluation. |
 | [facade/toolkit/make_notebooks.py](facade/toolkit/make_notebooks.ipynb) | 15 | Writes these notebooks. |
+| [facade/toolkit/make_readme_images.py](facade/toolkit/make_readme_images.ipynb) | 15 | Draws the README pictures in docs/images/ from the facade cases: the five variants, the roof types, the edit zones and (DECOLLAGE) the part labels. |
 | [facade/toolkit/compex2/__init__.py](facade/toolkit/compex2/__init__.ipynb) | 0 |  |
 | [facade/toolkit/compex2/caseformat.py](facade/toolkit/compex2/caseformat.ipynb) | 15 | Reads a facade case folder (manifest + voxel grids) into a `Case` object. |
 | [facade/toolkit/compex2/config.py](facade/toolkit/compex2/config.ipynb) | 2 | All fixed numbers of the facade study: voxel size, storey heights, zone sizes, solar sampling (latitude, days, hours). |

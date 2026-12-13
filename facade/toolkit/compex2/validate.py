@@ -31,6 +31,8 @@ CHANGED = {
     "decorgan": ["main.py", "modelAE.py"],
     "decollage": ["main.py", "modelAEPM.py"],
 }
+# original files kept under another name (README.md is this project's README)
+RENAMED = {"README.md": "README_original.md"}
 
 
 # ---------------------------------------------------------------- criteria
@@ -466,7 +468,7 @@ def check_integration(rep):
     for rel in tracked:
         if rel in CHANGED[method]:
             continue
-        a_, b_ = os.path.join(root, rel), os.path.join(REPO, rel)
+        a_, b_ = os.path.join(root, rel), os.path.join(REPO, RENAMED.get(rel, rel))
         if not os.path.exists(b_) or hashlib.sha256(open(a_, "rb").read()).digest() != hashlib.sha256(open(b_, "rb").read()).digest():
             differ.append(rel)
     rep.add(st, "other_original_files_unchanged", not differ, observed=differ or "%d files identical" % (len(tracked) - len(CHANGED[method])),
